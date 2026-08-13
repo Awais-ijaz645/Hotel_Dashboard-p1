@@ -10,6 +10,7 @@ import Staff from './pages/Staff';
 import Payments from './pages/Payments';
 import Reports from './pages/Reports';
 import Settings from './pages/Settings';
+import LeadFormPage from './pages/LeadFormPage'; // 1. Import your new lead form page
 
 export default function App() {
   return (
@@ -28,6 +29,7 @@ export default function App() {
               <Route path="/payments" element={<Payments />} />
               <Route path="/reports" element={<Reports />} />
               <Route path="/settings" element={<Settings />} />
+              <Route path="/leads" element={<LeadFormPage />} /> {/* 2. Add the route here */}
             </Routes>
           </main>
         </div>

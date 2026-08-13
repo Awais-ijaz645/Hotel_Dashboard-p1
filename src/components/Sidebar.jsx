@@ -11,7 +11,8 @@ import {
   Settings,
   Building2,
   ChevronDown,
-  Sparkles
+  Sparkles,
+  UserPlus
 } from 'lucide-react';
 
 export default function Sidebar() {
@@ -26,6 +27,7 @@ export default function Sidebar() {
     { name: 'Payments', path: '/payments', icon: CreditCard },
     { name: 'Reports', path: '/reports', icon: BarChart3 },
     { name: 'Settings', path: '/settings', icon: Settings },
+    { name: 'Lead Form', path: '/leads', icon: UserPlus }, // 👈 Added Lead Form here
   ];
 
   return (
